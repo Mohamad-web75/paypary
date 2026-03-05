@@ -1,0 +1,44 @@
+
+html{
+    scroll-behavior: smooth;
+}
+html , body{
+    overflow-x: hidden;
+    margin: 0;
+    width: auto;
+    font-family: 'paypary-custom' !important;
+    color: $textcolor !important;
+}
+h1 , h2 , h3 , h4 ,h5 , h6{
+    color: $titlecolor;
+}
+main{
+    padding-top: 4rem;
+}
+h1{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+a{
+    color: inherit;
+    text-decoration: none !important;
+}
+figure{
+    margin-bottom: 0;
+}
+
+ul{
+    list-style: none;
+    margin: 0!important;
+    padding: 0!important;
+}
+.himark{
+    color: $orangecolor;
+}
+.highmark2{
+    color: $maincolor
+}
+p{
+    line-height: 26px;
+}

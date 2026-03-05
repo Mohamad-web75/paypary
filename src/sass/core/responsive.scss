@@ -1,0 +1,125 @@
+@media ( max-width:992px) {
+    .dw-btn a{
+        padding: 5px 8px;
+        min-width: 100px;
+        font-size: 15px;
+    }
+    .slick-next{
+        right: 36% !important;
+    }
+    .slick-prev{
+        left: 36% !important;
+    }
+}
+@media ( max-width:768px){
+    .slick-next{
+        right: 32% !important;
+    }
+    .slick-prev{
+        left: 32% !important;
+    }
+    .openToggle span:nth-child(1){
+        transform: rotate(45deg) translate(-3px);
+        transform-origin: 0 0;
+    }
+    .openToggle span:nth-child(3){
+        transform: rotate(-45deg) translate(-3px);
+        transform-origin: 0 100%;
+    }
+    .openToggle .middle{
+         opacity: 0;
+    }
+    #main-menu{
+        position: absolute;
+        left: -1000px;
+        top: 4rem;
+        background: $secondrycolor;
+        margin: 0 !important;
+        width: 350px;
+        height: 600px;
+        padding-top: 2rem;
+        opacity: 0;
+        visibility: hidden;
+        transition: .8s;
+        padding:0;
+        ul{
+            flex-direction: column;
+            gap: 0px !important;
+            align-items: flex-start !important;
+        }
+        li{
+            width: 100%;
+        }
+        a{
+            width: 100%;
+            background: #8580cb;
+            border-bottom: solid 1px $maincolor;
+            padding: 10px;
+            display: block;
+        }
+        .has-child::before{
+            right: 15px;
+            top: 15px;
+        }
+    }
+    #main-menu.active-mob{
+        opacity: 1;
+        visibility: visible;
+        left: 0;
+        transition: .8s;
+    }
+    .img-banner img {
+        margin-right: 0rem;
+        max-width: 100%;
+    }
+    main {
+        padding-top: 3rem;
+    }
+    #part-3{
+        padding-top: 1rem;
+    }
+    #part-3:before {
+        width: 100%;
+        border-radius: 0;
+        height: 80%;
+        top: 60%;
+    }
+    .img-part-4{
+        padding: 2rem 0;
+    }
+    #footer{
+        padding-bottom: 3rem;
+    }
+    #main-menu .sub-menu{
+        position: relative;
+        // opacity: 1;
+        // visibility: visible;
+        height: 0;
+        transform: perspective(1200px) rotateX(0deg);
+        top: 0;
+        width: 100%;
+        border-radius: 0;
+        background: transparent;
+        padding: 0 !important;
+    }
+    #main-menu .menu > li:hover .sub-menu {
+        height: 100%;
+    }
+    #main-menu .sub-menu a{
+        background: transparent;
+        color: #fff;
+        
+    }
+    #main-menu .sub-menu a:hover{
+        color: #eaeaea;
+    }
+
+}
+@media ( max-width:600px){
+    .slick-next{
+        right: 28% !important;
+    }
+    .slick-prev{
+        left: 28% !important;
+    }
+}

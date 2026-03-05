@@ -1,0 +1,77 @@
+#banner{
+    background-color: $maincolor;
+    background-image: url(../../../assets/image/Group1.png);
+    background-position: 86%;
+    background-repeat: no-repeat;
+    background-size: 52%;
+    padding: 2rem 0 6rem;
+}
+.img-banner img{
+    margin-right: 13rem;
+}
+.colum-part1 h3:nth-child(3){
+    color: $maincolor;
+}
+#part-1 , #part-2 , #part-3 , #part-4{
+    padding-bottom: 3rem;
+    position: relative;
+}
+#part-1 {
+    padding-top: 3.5rem;
+}
+#part-2{
+    padding-top:4rem;
+}
+.slick-slide img{
+    margin: 0 auto;
+}
+.slick-dots button{
+    border-radius: 50%;
+    color: #101010 !important;
+    background: #eaeaea !important;
+    font-size: 13px !important;
+    font-weight: bold;
+}
+.slick-dots{
+    top:-50px;
+}
+.slick-dots .slick-active button{
+    background-color: $maincolor !important;
+    color: #fff !important;
+}
+.slick-prev, .slick-next {
+    top: -38px !important;
+    z-index: 10;
+}
+.slick-next{
+    right: 42% !important;
+}
+.slick-prev{
+    left: 42% !important;
+}
+.slick-prev:before, .slick-next:before{
+    color: #101010 !important;
+    font-weight: bold;
+}
+.dw-btn-2 a{
+    @include button-style2;
+}
+.dw-btn-3 a{
+    @include button-style3;
+}
+#part-3 .row{
+    color: #fff;
+    padding: 0 3rem;
+}
+ #part-3:before {
+    content: '';
+    width: 90%;
+    height: 65%;
+    background: $maincolor;
+    position: absolute;
+    right: 50%;
+    top: 47%;
+    transform: translate(50% , -50%);
+    z-index: -1;
+    border-radius: 70px;
+}

@@ -1,0 +1,21 @@
+
+//abstracts
+@import "./abstracts/mixins.scss";
+@import "./abstracts/variables.scss";
+//core
+@import "./core/reset.scss";
+@import "./core/typography.scss";
+
+
+
+// component
+@import "./components/button.scss";
+
+// layout
+@import "./layout/header.scss";
+@import "./layout/footer.scss";
+
+//pages
+@import "./pages/homepage.scss";
+
+@import "./core/responsive.scss";

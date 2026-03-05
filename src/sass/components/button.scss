@@ -1,0 +1,33 @@
+@mixin button-style1{
+   padding: 8px 15px;
+   background-color: transparent;
+   color: #fff;
+   border: solid 2px $secondrycolor;
+   border-radius: 7px;
+   min-width: 125px;
+   display: inline-block;
+   text-align: center;
+   transition: .3s;
+   &:hover , &.active{
+       color: #fff;
+       background-color: $secondrycolor;
+   }
+   &.active{
+     margin: 0 8px;
+   }
+}
+@mixin button-style2{
+  @include button-style1;
+    color: $maincolor;
+    border-color:$maincolor;
+    border-radius: 30px;
+    &:hover , &.active{
+        border-color:$maincolor;
+        background-color: $maincolor
+    }
+   
+}
+@mixin button-style3{
+  @include button-style2;
+  border-radius: 7px;
+}

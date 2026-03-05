@@ -1,0 +1,5 @@
+@mixin center-one-row($rowPosition) {
+    display: flex;
+    align-items: center;
+    justify-content: $rowPosition;
+}

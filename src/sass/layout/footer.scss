@@ -1,0 +1,35 @@
+#footer{
+    background: #645fa9;
+    color: #fff;
+    padding: 1rem 0;
+    padding-top: 4rem;
+}
+#footer a{
+    color: #fff;
+}
+.menu-footer ul {
+    line-height: 32px;
+}
+#footer .title , .logo-footer{
+    margin-bottom: 1rem;
+    color: #fff;
+}
+#footer .row{
+    border-bottom: solid 2px #9a8bff;
+    padding-bottom: 1rem;
+}
+#footer .social a{
+    background: #fff;
+    color: #645fa9;
+    padding: 5px 12px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+}
+.after-footer{
+    font-size: 14px;
+    padding-top: 2rem;
+    justify-content: space-between;
+}

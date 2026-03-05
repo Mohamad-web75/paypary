@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/main-styles.css" />
+    <link
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/slick.css" />
+    <link rel="stylesheet" href="./assets/css/slick-theme.css" />
+
+    <style>
+      #pay1 {
+        background: #fc9200;
+        padding: 1.5rem 0 0;
+        color: #fff;
+      }
+      .dw-btn-white a {
+        padding: 10px 25px;
+        background-color: white;
+        color: #645fa9;
+        border-radius: 7px;
+        min-width: 125px;
+        display: inline-block;
+        text-align: center;
+        transition: 0.3s;
+      }
+      .dw-btn-white a:hover {
+        background-color: #645fa9;
+        color: #fff;
+      }
+      .list-choose {
+        line-height: 33px;
+      }
+
+      .color-choose {
+        padding: 7px 16px;
+        border: solid 1px #8a7eed;
+        display: flex;
+        gap: 7px;
+        align-items: center;
+        border-radius: 25px;
+        cursor: pointer;
+      }
+      .color-choose.active {
+        border: solid 2px #434c57;
+      }
+      .color-choose .bult {
+        width: 20px;
+        height: 20px;
+        display: block;
+        border-radius: 50%;
+        background-color: #434c57;
+      }
+      .bult-pink .bult {
+        background-color: #f37297;
+      }
+      .bult-green .bult {
+        background-color: #00c898;
+      }
+      .bult-purple .bult {
+        background-color: #8a7eed;
+      }
+      #choos-pay .dw-btn-2 a {
+        border-radius: 8px;
+      }
+      .accar ul {
+        padding: 13px 10px 13px 0 !important;
+        border-bottom: solid 1px #c5c5c5;
+        cursor: pointer;
+      }
+      #ques h2 {
+        margin-right: 2rem;
+        font-size: 40px;
+      }
+      #ques {
+        background: #eaeaea;
+      }
+      @media (min-width: 992px) {
+        #pay3,
+        #pay4,
+        #pay5,
+        #pay6 {
+          max-width: 70%;
+          margin: 0 auto;
+        }
+        .title-choose {
+          font-size: 49px;
+          margin-bottom: 15px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header id="header" class="fixed-top">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-3 d-md-none">
+            <div class="humber">
+              <span></span>
+              <span class="middle"></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="col-6 col-md-6">
+            <div
+              class="d-flex align-items-center justify-content-center justify-content-md-start"
+            >
+              <div class="logo">
+                <a href="./index.html">
+                  <img src="./assets/image/Paypary-white.png" alt="" />
+                </a>
+              </div>
+              <div id="main-menu" class="ms-5">
+                <ul class="menu d-flex align-items-center gap-5">
+                  <li class="has-child">
+                    <a href="#" class="text-white">Personal</a>
+                    <ul class="sub-menu">
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-child">
+                    <a href="#" class="text-white">Business</a>
+                    <ul class="sub-menu">
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                      <li><a href="#">PayPary Card</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-3 col-md-6">
+            <div class="d-flex justify-content-end">
+              <div class="dw-btn btn-login d-none d-md-block">
+                <a href="" class="">Login</a>
+              </div>
+              <div class="dw-btn btn-acc d-none d-md-block">
+                <a href="" class="active">Creat Account</a>
+              </div>
+              <div
+                class="lang text-white d-flex justify-content-center align-items-center ms-2"
+              >
+                <span>TR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="pay1">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="banner-text pt-5 pt-md-0">
+                <h1 class="fw-bold text-white">PayPary Card</h1>
+                <p class="py-2">
+                  A single card in its true simplicity. With its privileges,
+                  PayPary card is the perfect card that suits your needs.
+                </p>
+                <div class="dw-btn-white">
+                  <a href="#"
+                    ><i class="fa fa-angle-right me-2"></i> Apply Now</a
+                  >
+                </div>
+                <div class="d-flex gap-3 mt-4">
+                  <span
+                    ><img src="./assets/image/Troy-Logo.webp" alt=""
+                  /></span>
+                  <span><img src="./assets/image/visa.webp" alt="" /></span>
+                  <span><img src="./assets/image/master.webp" alt="" /></span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="img-banner-card text-center">
+                <img
+                  src="./assets/image/MaskGroup1.webp"
+                  alt=""
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pay2" class="py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-5">
+              <div class="img-pay2 text-center">
+                <img
+                  src="./assets/image/Payparycard-Allcolors.webp"
+                  alt=""
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-md-7">
+              <h2 class="fw-bold">
+                <span class="highmark2">PayPary Card</span><br />
+                Designed by us, to ease your life
+              </h2>
+              <p class="my-3">
+                Spend smarter with ParamKart, earn rewards, get cashback.<br />
+                No fees, hassle-free.<br />
+                Have control over your budget. A card you can bank on!
+              </p>
+              <h6>No hidden fees, maintenance fees, card fees.</h6>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pay3">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="imgs-pay text-start">
+                <img src="./assets/image/Earn1.webp" alt="" class="img-fluid" />
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="content-pays">
+                <h3 class="highmark2 fw-bold">Earn</h3>
+                <p class="py-2">
+                  Earn cashback from brands and categories without minimum
+                  spending limits.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pay4">
+        <div class="container">
+          <div
+            class="row align-items-center flex-column flex-column-reverse flex-md-row"
+          >
+            <div class="col-12 col-md-6">
+              <div class="content-pays">
+                <h3 class="highmark2 fw-bold">Spend</h3>
+                <p class="py-2">Secure shopping anywhere around the world.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="imgs-pay text-end">
+                <img src="./assets/image/Earn2.webp" alt="" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pay5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="imgs-pay text-start">
+                <img src="./assets/image/Earn3.webp" alt="" class="img-fluid" />
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="content-pays">
+                <h3 class="highmark2 fw-bold">Safe, smart</h3>
+                <p class="py-2">
+                  We use advanced technologies and multi-layered payment
+                  security to protect your card from unauthorized use.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pay6">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="content-pays">
+                <h3 class="highmark2 fw-bold">
+                  Deposit<br />
+                  & Withdraw
+                </h3>
+                <p class="py-2">Deposit/withdraw money at all local ATMs.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="imgs-pay text-end">
+                <img src="./assets/image/Earn4.webp" alt="" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="choos-pay" class="py-3 pb-4">
+        <div class="container">
+          <div class="row py-5">
+            <div class="col-12">
+              <h2 class="title-choose text-center fw-bold">
+                Choose your <span class="highmark2">PayPary</span> Card.
+              </h2>
+              <p class="text-center">
+                One of the most preferred cards in Turkey. Spend smarter with
+                PayPary, get cashback.
+              </p>
+            </div>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+              <div class="img-choose text-center">
+                <img src="./assets/image/pay2.webp" alt="" class="img-fluid" />
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="content-choose pt-5 pt-md-0">
+                <img
+                  src="./assets/image/Paypary-orange.webp"
+                  alt=""
+                  class="img-fluid"
+                />
+                <p class="py-3">
+                  Use your uniquely designed Papara Card freely. Earn cash
+                  instantly with the Cashback Program.
+                </p>
+                <ul class="list-choose">
+                  <li>
+                    <i class="fa fa-angle-right pe-2"></i>Valid all over the
+                    world
+                  </li>
+                  <li><i class="fa fa-angle-right pe-2"></i>Online Shopping</li>
+                  <li><i class="fa fa-angle-right pe-2"></i>Paying Bills</li>
+                  <li>
+                    <i class="fa fa-angle-right pe-2"></i>Buying All Kinds of
+                    Gift Cards
+                  </li>
+                  <li>
+                    <i class="fa fa-angle-right pe-2"></i>Purchase From a POS
+                    Machine
+                  </li>
+                  <li>
+                    <i class="fa fa-angle-right pe-2"></i>Receive Cash From a
+                    Bank ATM
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="row mt-4">
+            <div class="container">
+              <div class="col-12">
+                <h6 class="text-center highmark2">Select Color</h6>
+                <div class="d-flex gap-2 justify-content-center mt-3">
+                  <div class="color-choose active">
+                    <span class="bult"></span> Black
+                  </div>
+                  <div class="color-choose bult-pink">
+                    <span class="bult"></span> Pink
+                  </div>
+                  <div class="color-choose bult-green">
+                    <span class="bult"></span> Green
+                  </div>
+                  <div class="color-choose bult-purple">
+                    <span class="bult"></span> Purple
+                  </div>
+                </div>
+                <div class="dw-btn-2 text-center mt-5">
+                  <a href="#" class="active">Open an account</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="ques" class="py-5 mt-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-md-4 text-start text-md-end">
+              <h2 class="fw-bold d-inline-block text-start">
+                Frequently<br />
+                Asked<br />
+                <span class="highmark2">Questions</span>
+              </h2>
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="accar">
+                <ul>
+                  <li>How can I review my purchase history?</li>
+                </ul>
+                <ul>
+                  <li>What is Papara Card?</li>
+                </ul>
+                <ul>
+                  <li>
+                    How can I have a Papara (Black, Gray, Rose, Almond, Teal)
+                    Card?
+                  </li>
+                </ul>
+                <ul>
+                  <li>What is the Split Bill feature?</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-3">
+            <div class="logo-footer">
+              <img
+                src="./assets/image/footerlogo.png"
+                alt=""
+                class="img-fluid"
+              />
+            </div>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Obcaecati accusantium eaque provident dolores ex aliquid delectus
+              at ratione blanditiis explicabo! Tenetur adipisci sunt, asperiores
+              doloribus pariatur ea dicta neque fugit.
+            </p>
+          </div>
+          <div class="col-12 col-md-3">
+            <h5 class="title fw-bold">PayPary</h5>
+            <div class="menu-footer">
+              <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us </a></li>
+                <li><a href="#">Culture</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Add Money</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-md-3">
+            <h5 class="title fw-bold">Support</h5>
+            <div class="menu-footer">
+              <ul>
+                <li><a href="#">Contact Us </a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Card Status Inquiry </a></li>
+                <li><a href="#">Purchase Dispute </a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-12 col-md-3">
+            <h5 class="title fw-bold">Other Links</h5>
+            <div class="menu-footer">
+              <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Glossary</a></li>
+                <li><a href="#">Cancellation / Refund Transactions</a></li>
+                <li><a href="#">Fees and Limits</a></li>
+              </ul>
+            </div>
+            <div class="social d-flex gap-2 mt-3">
+              <span
+                ><a href="#"><i class="fa fa-facebook"></i></a
+              ></span>
+              <span
+                ><a href="#"><i class="fa fa-instagram"></i></a
+              ></span>
+              <span
+                ><a href="#"><i class="fa fa-twitter"></i></a
+              ></span>
+              <span
+                ><a href="#"><i class="fa fa-youtube"></i></a
+              ></span>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex after-footer flex-column flex-md-row">
+          <p class="text-white">©2023. All rights reserved.</p>
+          <ul class="d-flex gap-3 flex-column flex-md-row">
+            <li><a href="#">Information Society Services </a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#"> Enlightenment Text </a></li>
+            <li><a href="#">Security Advice</a></li>
+            <li><a href="#">Business Permit </a></li>
+            <li><a href="#">Frame Agreement</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://code.jquery.com/jquery-3.6.3.min.js"
+      integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU="
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/master.js"></script>
+  </body>
+</html>
